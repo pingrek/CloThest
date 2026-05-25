@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clothest | Outfit Studio</title>
+  <script type="module" src="main.js" defer></script>
+</head>
+
+<body>
+  <main class="container">
+    
+    <div class="brand-header" style="margin-top: 25px; text-align: center;">
+      <h1 style="font-size: 2.2rem; font-weight: 900; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 2px; color: #000000;">
+        Clothest
+      </h1>
+      <p class="subtitle" style="font-size: 0.8rem; color: #666; letter-spacing: 1px; text-transform: uppercase; margin-top: 0;">
+        Tu probador de ropa inteligente
+      </p>
+    </div>
+
+    <div id="pantalla-crear-avatar" class="screen-box">
+      <section class="card wide-card">
+        <h2>Configura tu Perfil por Primera Vez</h2>
+        <p style="color: #666; font-size: 0.9rem; margin-bottom: 1.5rem;">
+          Sube tu rostro y define las dimensiones de tu cuerpo para moldear tu maniquí virtual de Clothest y calcular tu talla ideal.
+        </p>
+        
+        <div class="upload-zone" id="avatar-zone">
+          <p>📸 Sube tu foto de rostro / cuerpo completo</p>
+          <input type="file" id="avatar-input" accept="image/*" />
+        </div>
+        
+        <div id="avatar-preview" class="preview-box"></div>
+
+        <div id="seccion-medidas" class="measures-panel">
+          <h3>规格 📏 Ajusta las medidas de tu cuerpo:</h3>
+          
+          <div class="slider-group">
+            <label>Estatura: <span><span id="val-estatura">170</span> cm</span></label>
+            <input type="range" id="input-estatura" min="140" max="210" value="170">
+          </div>
+
+          <div class="slider-group">
+            <label>Contorno de Pecho: <span><span id="val-pecho">95</span> cm</span></label>
+            <input type="range" id="input-pecho" min="70" max="130" value="95">
+          </div>
+
+          <div class="slider-group">
+            <label>Contorno de Cintura: <span><span id="val-cintura">80</span> cm</span></label>
+            <input type="range" id="input-cintura" min="60" max="120" value="80">
+          </div>
+
+          <div class="slider-group">
+            <label>Contorno de Cadera: <span><span id="val-cadera">100</span> cm</span></label>
+            <input type="range" id="input-cadera" min="70" max="140" value="100">
+          </div>
+        </div>
+        
+        <button id="btn-guardar-avatar" class="btn-primary" style="margin-top: 1.5rem; display: none;">
+          💾 Guardar Perfil y Comenzar
+        </button>
+      </section>
+    </div>
+
+    <div id="pantalla-probador" class="screen-box" style="display: none;">
+      <div class="grid-layout">
+        
+        <section class="card">
+          <h2>Tu Avatar Fijo</h2>
+          <div id="avatar-fijo-container" class="avatar-fixed-box"></div>
+          
+          <button id="btn-borrar-perfil" class="btn-danger" style="margin-top: 1.5rem;">
+            ⚙️ Resetear Perfil
+          </button>
+        </section>
+
+        <section class="card" style="display: flex; flex-direction: column; gap: 12px;">
+          <h2>Tu Armario Completo</h2>
+          
+          <div class="item-armario">
+            <label class="label-prenda">👕 Parte Superior (Playera / Chamarra)</label>
+            <div class="upload-zone tight-zone">
+              <p>📸 Cargar Superior</p>
+              <input type="file" id="clothing-torso-input" accept="image/*" />
+            </div>
+            <div id="preview-torso" class="preview-mini"></div>
+          </div>
+
+          <div class="item-armario">
+            <label class="label-prenda">👖 Parte Inferior (Pantalón / Jeans)</label>
+            <div class="upload-zone tight-zone">
+              <p>📸 Cargar Inferior</p>
+              <input type="file" id="clothing-legs-input" accept="image/*" />
+            </div>
+            <div id="preview-legs" class="preview-mini"></div>
+          </div>
+
+          <div class="item-armario">
+            <label class="label-prenda">👟 Calzado (Tenis / Zapatos)</label>
+            <div class="upload-zone tight-zone">
+              <p>📸 Cargar Calzado</p>
+              <input type="file" id="clothing-shoes-input" accept="image/*" />
+            </div>
+            <div id="preview-shoes" class="preview-mini"></div>
+          </div>
+        </section>
+
+      </div>
+
+      <button id="btn-tryon" class="btn-primary" style="margin-top: 2rem;">
+        ⬛ Vestir Outfit Completo con IA
+      </button>
+
+      <section class="card result-card" style="margin-top: 2rem; width: 100%;">
+        <h2>Diseño del Outfit Armado</h2>
+        <div id="result-box" class="result-box">
+          <p style="color: #666;">Selecciona las prendas de tu armario y presiona el botón para proyectar tu combinación completa.</p>
+        </div>
+      </section>
+    </div>
+
+  </main>
+</body>
+</html>

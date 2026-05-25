@@ -1,0 +1,202 @@
+:root {
+  --bg-main: #f9f9f9;
+  --bg-card: #ffffff;
+  --text-main: #000000;
+  --text-muted: #666666;
+  --border-color: #e5e5e5;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.brand-header {
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+  text-align: left;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 0;
+  margin-bottom: 15px;
+  border-bottom: 2px solid var(--text-main);
+  padding-bottom: 6px;
+}
+
+.grid-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* ENTORNO DE CARGAS */
+.upload-zone {
+  border: 1px dashed #b5b5b5;
+  background: #fbfbfb;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.tight-zone {
+  padding: 10px !important;
+  background: #fafafa;
+}
+
+.upload-zone p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.upload-zone input[type="file"] {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.preview-box img {
+  max-width: 100%;
+  max-height: 140px;
+  display: block;
+  margin: 10px auto 0 auto;
+}
+
+.preview-mini {
+  text-align: center;
+}
+
+.item-armario {
+  border-bottom: 1px dashed #eee;
+  padding-bottom: 8px;
+}
+
+.item-armario:last-child {
+  border-bottom: none;
+}
+
+.label-prenda {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #333;
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* MEDIDAS */
+.measures-panel {
+  margin-top: 20px;
+  background: #fcfcfc;
+  border: 1px solid var(--border-color);
+  padding: 15px;
+}
+
+.measures-panel h3 {
+  font-size: 0.9rem;
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: var(--text-main);
+  text-transform: uppercase;
+}
+
+.slider-group {
+  margin-bottom: 12px;
+}
+
+.slider-group label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.slider-group input[type="range"] {
+  width: 100%;
+  accent-color: var(--text-main);
+  margin-top: 4px;
+}
+
+/* ACCIONES */
+.btn-primary {
+  background: var(--text-main);
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 14px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.btn-danger {
+  background: transparent;
+  color: #E31B23;
+  border: 1px solid #E31B23;
+  width: 100%;
+  padding: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.result-box {
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
+
+.spinner {
+  border: 2px solid #000000;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
